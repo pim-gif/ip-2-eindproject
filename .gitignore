@@ -1,0 +1,7 @@
+_build
+*.pdf
+.ipynb_checkpoints/
+.pixi/*
+!.pixi/config.toml
+.vscode/
+.DS_Store
